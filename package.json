@@ -1,6 +1,10 @@
 {
   "name": "croc-store",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juliobonon/croc-store.git"
+  },
   "description": "A ROM store for Steam Deck using CrocDB API",
   "type": "module",
   "scripts": {
